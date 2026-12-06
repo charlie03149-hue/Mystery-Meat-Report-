@@ -1,6 +1,4 @@
-# Simulated Bristol Foodborne Outbreak Analysis
-
-This repository contains the completed teaching simulation for the fictional Bristol foodborne outbreak scenario. All outlets, samples and cases are fictional.
+# Mystery Meat Report & Analysis
 
 ## Project archive
 
