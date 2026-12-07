@@ -1,0 +1,6 @@
+group,representative,best_named_hit,accession,identity_percent,query_cover_percent,evalue,note
+1,seq003|outlet_08,DNA-directed RNA polymerase subunit beta [Bifidobacterium longum],WP_250237484.1,99.13,100,0.0,ClusteredNR; top named hit; displayed E-value 0.0.
+2,seq013|outlet_01,DNA-directed RNA polymerase subunit beta [Staphylococcus aureus],WP_349740336.1,99.83,100,0.0,ClusteredNR; top named hit; displayed E-value 0.0.
+3,seq069|outlet_01,DNA-directed RNA polymerase subunit beta [Citricoccus zhacaiensis],WP_188806039.1,90.37,100,0.0,ClusteredNR; top named hit; displayed E-value 0.0.
+4,seq060|outlet_08,"DNA-directed RNA polymerase subunit beta, partial [Brachybacterium]",WP_263594217.1,90.92,100,0.0,ClusteredNR; two higher-scoring cluster entries were multispecies; this is the highest-scoring named Brachybacterium match observed.
+5,seq011|outlet_06,DNA-directed RNA polymerase subunit beta [Ligilactobacillus aviarius],WP_278851850.1,86.46,99,0.0,ClusteredNR; top named hit observed; displayed E-value 0.0.
