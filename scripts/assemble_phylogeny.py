@@ -1,12 +1,10 @@
 """Combine five representative proteins, references and one outgroup for MAFFT."""
 
-from pathlib import Path
 from Bio import SeqIO
 
-root = Path(__file__).resolve().parents[1]
-representative_file = root / "results/representative_proteins.faa"
-reference_file = root / "results/reference_proteins.faa"
-output_file = root / "results/phylogeny_sequences.faa"
+representative_file = "results/representative_proteins.faa"
+reference_file = "results/reference_proteins.faa"
+output_file = "results/phylogeny_sequences.faa"
 representative_groups = {
     "seq003|outlet_08": 1, "seq013|outlet_01": 2,
     "seq069|outlet_01": 3, "seq060|outlet_08": 4,
