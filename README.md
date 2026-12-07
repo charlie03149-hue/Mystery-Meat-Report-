@@ -59,4 +59,4 @@ OUTGROUP=outgroup_P0A8V2_Escherichia_coli Rscript scripts/phylogeny.R
 
 ## GitHub repository
 
-Public GitHub repository URL: https://github.com/charlie03149-hue/Mystery-Meat-Report-.
+Public GitHub repository URL: https://github.com/charlie03149-hue/Mystery-Meat-Report-
