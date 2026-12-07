@@ -1,4 +1,4 @@
-# Bristol Simulated Foodborne Outbreak Sequence Analysis
+# Bristol Mystery Meat
 
 This teaching simulation analyses 100 bacterial DNA sequences from eight fictional food outlets (`outlet_01`–`outlet_08`). It is not a real outbreak investigation. The analysis identifies five sequence groups and compares one representative protein from each group with database matches and reference sequences. A conserved single gene can suggest taxonomic relationships, but cannot prove that an organism caused illness or identify the source of an outbreak.
 
